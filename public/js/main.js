@@ -362,11 +362,8 @@
       status.classList.toggle("is-ok", state === "ok");
     };
 
-    const whatsappNumber = (() => {
-      const callLink = $('a[href^="tel:"]');
-      const digits = callLink ? callLink.getAttribute("href").replace(/\D/g, "") : "";
-      return digits || "919715032513";
-    })();
+    const whatsappNumber =
+      String(form.dataset.whatsapp || "").replace(/\D/g, "") || "919715032513";
 
     form.addEventListener("submit", (event) => {
       event.preventDefault();

@@ -240,6 +240,7 @@ function footer() {
       <p class="footer-tagline">Interiors and exterior finishing for homes, offices and shops across Tamil Nadu.</p>
       <address class="footer-contact">
         <a href="tel:${site.phone}">${esc(site.phoneDisplay)}</a>
+        <a href="tel:${site.phoneAlt}">${esc(site.phoneAltDisplay)}</a>
         <a href="mailto:${site.email}">${esc(site.email)}</a>
         <span>${esc(site.street)}, ${esc(site.locality)}, ${esc(site.region)}${site.postalCode ? ` ${esc(site.postalCode)}` : ""}</span>
         ${site.hoursDisplay ? `<span>${esc(site.hoursDisplay)}</span>` : ""}
@@ -269,7 +270,7 @@ function footer() {
       <h2>Start a project</h2>
       <p>Tell us which rooms you want to change. We will visit, measure and send you a clear quote.</p>
       <a class="btn btn--beige btn--block" href="/contact">Book a site visit${icons.arrow}</a>
-      <a class="footer-wa" href="${waHref(WA_DEFAULT)}" target="_blank" rel="noopener noreferrer">${icons.whatsapp}WhatsApp ${esc(site.phoneDisplay)}</a>
+      <a class="footer-wa" href="${waHref(WA_DEFAULT)}" target="_blank" rel="noopener noreferrer">${icons.whatsapp}WhatsApp ${esc(site.whatsappDisplay)}</a>
     </div>
   </div>
 
@@ -383,14 +384,14 @@ function localBusiness() {
     },
     telephone: site.phone,
     email: site.email,
-    contactPoint: {
+    contactPoint: [site.phone, site.phoneAlt].map((telephone) => ({
       "@type": "ContactPoint",
       contactType: "sales",
-      telephone: site.phone,
+      telephone,
       email: site.email,
       areaServed: "IN",
       availableLanguage: ["en", "ta"],
-    },
+    })),
     priceRange: "₹₹",
     address: {
       "@type": "PostalAddress",
@@ -446,33 +447,8 @@ function localBusiness() {
         },
       })),
     },
-    ...(typeof googleReviewsData.rating === "number" &&
-      typeof googleReviewsData.totalReviews === "number" &&
-      googleReviewsData.totalReviews > 0
-      ? {
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: googleReviewsData.rating,
-          reviewCount: googleReviewsData.totalReviews,
-          bestRating: 5,
-          worstRating: 1,
-        },
-      }
-      : {}),
-    ...(allReviews.length
-      ? {
-        review: allReviews.map((r) => ({
-          "@type": "Review",
-          author: { "@type": "Person", name: r.name },
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: Math.max(1, Math.min(5, Number(r.rating) || 5)),
-            bestRating: 5,
-          },
-          reviewBody: r.text,
-        })),
-      }
-      : {}),
+    // No aggregateRating/review here: Google does not allow a business to mark up
+    // reviews of itself on its own site. The visible review cards stay.
   };
 }
 
@@ -1359,7 +1335,7 @@ const contactBody = `
     <div class="contact-card" data-reveal>
       <h2>Request a site visit</h2>
       <p class="contact-card__lead">Fill this in and we will open WhatsApp with your details ready to send. Nothing is stored on this website.</p>
-      <form class="quote-form" data-quote-form data-service-map='${esc(
+      <form class="quote-form" data-quote-form data-whatsapp="${site.whatsapp}" data-service-map='${esc(
   JSON.stringify(Object.fromEntries(services.map((s) => [s.slug, s.name]))),
 )}'>
         <div class="field">
@@ -1400,7 +1376,7 @@ const contactBody = `
       <ul class="contact-list">
         <li>
           <span class="contact-list__icon">${icons.phone}</span>
-          <div><h3>Phone</h3><a href="tel:${site.phone}">${esc(site.phoneDisplay)}</a></div>
+          <div><h3>Phone</h3><a href="tel:${site.phone}">${esc(site.phoneDisplay)}</a><br><a href="tel:${site.phoneAlt}">${esc(site.phoneAltDisplay)}</a></div>
         </li>
         <li>
           <span class="contact-list__icon">${icons.whatsapp}</span>
@@ -1441,7 +1417,7 @@ pages.push({
   urlPath: "/contact",
   title: "Contact AV Interior Decoration | Thoothukudi, Tamil Nadu",
   description:
-    "Book a free interior site visit & itemised quote in Thoothukudi (Tuticorin) or anywhere in Tamil Nadu. Call or WhatsApp +91 97150 32513 today.",
+    "Book a free interior site visit & itemised quote in Thoothukudi (Tuticorin) or anywhere in Tamil Nadu. Call +91 95669 63121 today.",
   body: contactBody,
   graph: [
     breadcrumbSchema([
@@ -1655,7 +1631,8 @@ const llmsTxt = `# ${site.name}
 ## Business details
 - Name: ${site.name}
 - Address: ${fullAddress}
-- Phone / WhatsApp: ${site.phoneDisplay} (${site.phone})
+- Phone: ${site.phoneDisplay}, ${site.phoneAltDisplay}
+- WhatsApp: ${site.whatsappDisplay}
 - Email: ${site.email}
 - Hours: ${site.hoursDisplay}
 - Google Maps: ${site.mapsLink}
@@ -1679,7 +1656,8 @@ const llmsFullTxt = `# ${site.name} — Complete Knowledge Base
 - Category: Home & Construction Business / Interior and Exterior Decoration
 - Office Address: ${fullAddress}
 - Coordinates: ${site.geo.lat}, ${site.geo.lng}
-- Phone & WhatsApp: ${site.phoneDisplay}
+- Phone: ${site.phoneDisplay}, ${site.phoneAltDisplay}
+- WhatsApp: ${site.whatsappDisplay}
 - Email: ${site.email}, ${site.ownerEmail}
 - Opening Hours: ${site.hoursDisplay}
 - Google Maps Profile: ${site.mapsLink}

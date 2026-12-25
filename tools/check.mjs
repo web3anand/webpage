@@ -11,6 +11,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { site } from "./content.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const out = path.join(root, "public");
@@ -158,6 +159,17 @@ for (const file of htmlFiles) {
     errors.push(`${where}: favicon link should use a stable URL without ?v= query strings`);
   }
   if (!/<h1\b[^>]*>[\s\S]*?<\/h1>/i.test(html)) errors.push(`${where}: missing <h1>`);
+
+  // Every absolute URL to this site must use the one canonical host.
+  const otherHost = site.url.includes("://www.")
+    ? site.url.replace("://www.", "://")
+    : site.url.replace("://", "://www.");
+  if (html.includes(otherHost)) errors.push(`${where}: uses ${otherHost} instead of ${site.url}`);
+
+  // Google does not allow self-serving review markup on a business's own site.
+  if (/"(aggregateRating|review)":/.test(html)) {
+    errors.push(`${where}: review or aggregateRating found in structured data`);
+  }
   if (/abacus\.jasoncameron\.dev|data-visits|data-visit-count/i.test(html)) {
     errors.push(`${where}: leftover visitor counter markup found`);
   }

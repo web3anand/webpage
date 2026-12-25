@@ -16,4 +16,4 @@ Allow: /
 User-agent: Claude-SearchBot
 Allow: /
 
-Sitemap: https://avinteriordecoration.com/sitemap.xml
+Sitemap: https://www.avinteriordecoration.com/sitemap.xml
