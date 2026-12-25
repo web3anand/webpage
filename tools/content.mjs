@@ -6,13 +6,18 @@
  */
 
 export const site = {
-  // ⚠️ Replace with the live domain before deploying.
-  url: "https://avinteriordecoration.com",
+  // Must match the host the live site serves (non-www redirects to www).
+  url: "https://www.avinteriordecoration.com",
   name: "AV Interior Decoration",
   shortName: "AV Interior Decoration",
   tagline: "Interior & exterior works across Tamil Nadu",
-  phoneDisplay: "+91 97150 32513",
-  phone: "+919715032513",
+  // Main number: matches the Google Business Profile.
+  phoneDisplay: "+91 95669 63121",
+  phone: "+919566963121",
+  // Second number, also used for WhatsApp.
+  phoneAltDisplay: "+91 97150 32513",
+  phoneAlt: "+919715032513",
+  whatsappDisplay: "+91 97150 32513",
   whatsapp: "919715032513",
   email: "contact@avinteriordecoration.com",
   ownerEmail: "anand@avinteriordecoration.com",
@@ -81,7 +86,7 @@ export const nav = [
  *     source: "Google", // optional badge (e.g. "Google")
  *     date: "2026-10",  // optional display label
  *   }
- * The review cards and Review JSON-LD only render when this list has entries.
+ * The review cards only render when this list has entries.
  */
 export const testimonials = [];
 
@@ -202,7 +207,7 @@ export const homeFaqs = [
   },
   {
     q: "How do I get a price or book a free site visit?",
-    a: "Call or WhatsApp +91 97150 32513 with the rooms you want to work on, or submit the contact form. We visit your site, take exact measurements, bring material samples and give you a free itemised quotation separating material and labour.",
+    a: "Call +91 95669 63121 or WhatsApp +91 97150 32513 with the rooms you want to work on, or submit the contact form. We visit your site, take exact measurements, bring material samples and give you a free itemised quotation separating material and labour.",
   },
   {
     q: "Which interior materials last best in Thoothukudi's coastal humidity?",
@@ -241,7 +246,7 @@ export const services = [
     title: "Modular Kitchens & Cupboards | Thoothukudi & Tamil Nadu",
     description:
       "Modular kitchens, wardrobes and TV units built to measure in Thoothukudi and across Tamil Nadu. PVC, MDF, plywood and aluminium. Free itemised quote.",
-    h1: "Modular kitchens and cupboards, built to measure",
+    h1: "Modular kitchens and cupboards in Thoothukudi",
     lead:
       "A kitchen has to survive steam, oil, monsoon damp and a family using it every day. We plan the layout around how you cook, then choose the carcass and shutter materials that will still look right years from now.",
     intro: [
@@ -308,7 +313,7 @@ export const services = [
     title: "False Ceiling Work in Thoothukudi & Tamil Nadu",
     description:
       "Gypsum, grid, PVC and thermocol false ceilings with cove lighting, AC ducting and access panels. Based in Thoothukudi, working across Tamil Nadu.",
-    h1: "False ceilings that hide the services and lift the room",
+    h1: "False ceiling work in Thoothukudi",
     lead:
       "A ceiling is the one surface you cannot move later. We plan it around your AC ducts, wiring, light fittings and room height — then choose a material that suits the room rather than the trend.",
     intro: [
@@ -372,7 +377,7 @@ export const services = [
     title: "Blinds & Curtains in Thoothukudi & Tamil Nadu",
     description:
       "Made-to-measure roller, zebra, roman, venetian, wooden, bamboo and blackout blinds and curtains. Measured and fitted across Tamil Nadu from Thoothukudi.",
-    h1: "Blinds and curtains, fitted for coastal light",
+    h1: "Blinds and curtains in Thoothukudi",
     lead:
       "The right window covering cuts heat and glare without making a room feel closed in. We measure the recess, talk through how the room is used, and fit a blind or curtain that actually operates smoothly.",
     intro: [
@@ -440,7 +445,7 @@ export const services = [
     title: "UPVC Windows & Doors | Thoothukudi & Tamil Nadu",
     description:
       "Sliding, openable and fixed UPVC windows and doors with sealed gaskets, drainage and optional mosquito nets. Based in Thoothukudi, working across Tamil Nadu.",
-    h1: "UPVC windows and doors for salt air and monsoon rain",
+    h1: "UPVC windows and doors in Thoothukudi",
     lead:
       "UPVC does not rust, swell or need repainting, which is why it holds up so well on the coast. The difference between a good and a poor installation is in the profile, the reinforcement and how carefully the frame is sealed.",
     intro: [
@@ -504,7 +509,7 @@ export const services = [
     title: "Aluminium Partitions & Windows | Thoothukudi & Tamil Nadu",
     description:
       "Office partitions, sliding and openable windows in powder-coated aluminium with glass infill. Measured and installed across Tamil Nadu from Thoothukudi.",
-    h1: "Aluminium partitions, windows and fabrication",
+    h1: "Aluminium partitions and windows in Thoothukudi",
     lead:
       "Aluminium is still the most practical way to divide an office, glaze a balcony or replace a rusting steel window. The frame section and the finishing decide how long it lasts.",
     intro: [
@@ -569,7 +574,7 @@ export const services = [
     title: "Glass Partitions & Railings | Thoothukudi & Tamil Nadu",
     description:
       "Toughened glass partitions, balcony and staircase railings with stainless steel or aluminium hardware. Based in Thoothukudi, working across Tamil Nadu.",
-    h1: "Toughened glass partitions and railings",
+    h1: "Toughened glass partitions and railings in Thoothukudi",
     lead:
       "Glass keeps light moving through a space and makes a staircase or balcony feel open. It also has to be the right thickness, correctly supported and safely installed — this is not a place to improvise.",
     intro: [
@@ -634,7 +639,7 @@ export const services = [
     title: "Flooring in Thoothukudi & Tamil Nadu | Vinyl & Wood",
     description:
       "Vinyl, wooden and carpet flooring with subfloor preparation, moisture checks and clean installation. Based in Thoothukudi, working across Tamil Nadu.",
-    h1: "Flooring that stands up to a coastal climate",
+    h1: "Vinyl and wooden flooring in Thoothukudi",
     lead:
       "Most flooring failures start under the floor, not on top of it. Moisture, uneven screed and poor expansion gaps cause more problems than the surface material ever does.",
     intro: [
@@ -697,7 +702,7 @@ export const services = [
     title: "Mosquito Nets for Windows & Doors | Thoothukudi & Tamil Nadu",
     description:
       "Pleated, honeycomb, magnetic, fibreglass and openable mosquito nets for windows and doors. Measured and fitted across Tamil Nadu from Thoothukudi.",
-    h1: "Mosquito nets that do not block the breeze",
+    h1: "Mosquito nets for windows and doors in Thoothukudi",
     lead:
       "In a coastal town you want the windows open in the evening. A well-fitted net lets the air in, keeps the mosquitoes out, and still lets you reach the handle and close the window.",
     intro: [

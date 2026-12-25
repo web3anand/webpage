@@ -5,7 +5,8 @@
 - Category: Home & Construction Business / Interior and Exterior Decoration
 - Office Address: No. 2H/702A, Annai Theresa Nagar, Millerpuram, Thoothukudi (Tuticorin), Tamil Nadu 628008, India
 - Coordinates: 8.8027577, 78.1174878
-- Phone & WhatsApp: +91 97150 32513
+- Phone: +91 95669 63121, +91 97150 32513
+- WhatsApp: +91 97150 32513
 - Email: contact@avinteriordecoration.com, anand@avinteriordecoration.com
 - Opening Hours: Mon – Sat, 9:00 AM – 6:00 PM (Sun closed)
 - Google Maps Profile: https://maps.app.goo.gl/CGsX2YnmGyaSUxBZ6
@@ -26,7 +27,7 @@
 
 ## Services in detail
 ### Modular Kitchens & Cupboards
-- URL: https://avinteriordecoration.com/services/modular-kitchens
+- URL: https://www.avinteriordecoration.com/services/modular-kitchens
 - Summary: A kitchen has to survive steam, oil, monsoon damp and a family using it every day. We plan the layout around how you cook, then choose the carcass and shutter materials that will still look right years from now.
 - Details: Most of the work happens before a single board is cut. We measure the room, check where the sink, hob, chimney and sockets need to sit, and agree on the working triangle — storage, preparation and cooking — before we talk finishes. Thoothukudi's coastal air is hard on anything that absorbs moisture. For kitchens, utility areas and bathrooms we usually recommend PVC or UPVC carcasses with aluminium or moisture-resistant shutters; for bedrooms and living rooms, plywood and MDF give you more finish options at a lower cost.
 - Included: Site measurement and a layout drawing before work starts; Carcass and shutter options priced separately; Hinges, channels, handles and edge banding included in the quote; Cut-outs and clearances coordinated with your chimney, hob and sink; Installation, alignment and a final walkthrough
@@ -44,7 +45,7 @@
     A: In most cases, yes. Bring a shutter, a laminate sample or a clear photo and we will match the closest laminate, acrylic or PVC finish available.
 
 ### False Ceiling
-- URL: https://avinteriordecoration.com/services/false-ceiling
+- URL: https://www.avinteriordecoration.com/services/false-ceiling
 - Summary: A ceiling is the one surface you cannot move later. We plan it around your AC ducts, wiring, light fittings and room height — then choose a material that suits the room rather than the trend.
 - Details: In living rooms, gypsum gives the cleanest joints and takes paint or texture well, which is why most of our cove-lit ceilings use it. Grid ceilings are quicker and give you access to the plenum above, so they suit offices and utility areas. PVC and thermocol panels are a practical choice for kitchens, bathrooms and budget renovations where moisture is the main concern. The design question is usually about height. A dropped ceiling eats 100–150 mm or more depending on ducting and fittings, so we set the lowest point first and work outwards. Beams, door heads and window tops decide how deep the cove can be.
 - Included: Ceiling layout marked on site, including light and fan positions; Framing, boarding and jointing with the finish you choose; Cove details for concealed strip lighting; Access panels for AC units and junction boxes; Painting-ready surfaces and site clearing
@@ -62,7 +63,7 @@
     A: We coordinate the ceiling with your electrician, or arrange the wiring and fittings as part of the job. Light positions are marked before boarding begins.
 
 ### Blinds & Curtains
-- URL: https://avinteriordecoration.com/services/blinds-and-curtains
+- URL: https://www.avinteriordecoration.com/services/blinds-and-curtains
 - Summary: The right window covering cuts heat and glare without making a room feel closed in. We measure the recess, talk through how the room is used, and fit a blind or curtain that actually operates smoothly.
 - Details: West-facing windows in Thoothukudi take a lot of afternoon sun. For those, a roller or zebra blind with a heat-reflective fabric makes an immediate difference. Bedrooms usually want blackout; living rooms often need a sheer layer by day and something heavier at night. We fit inside the recess where the window allows it, and outside the recess where the wall is uneven or the window opens outwards. Curtains are made to the drop you want, with the track or rod positioned so the fabric clears the floor and the AC unit.
 - Included: On-site measurement of every window and door; Fabric, colour and opacity samples to compare at home; Recess or face fitting, whichever suits the window; Tracks, rods, brackets and child-safe chain fittings; Installation and a walkthrough of how to operate and clean
@@ -80,7 +81,7 @@
     A: Yes. We check the frame depth and choose brackets that fit without interfering with the opening mechanism.
 
 ### UPVC Windows & Doors
-- URL: https://avinteriordecoration.com/services/upvc-windows-and-doors
+- URL: https://www.avinteriordecoration.com/services/upvc-windows-and-doors
 - Summary: UPVC does not rust, swell or need repainting, which is why it holds up so well on the coast. The difference between a good and a poor installation is in the profile, the reinforcement and how carefully the frame is sealed.
 - Details: We fit multi-chamber UPVC profiles with steel reinforcement, rubber gaskets and proper drainage slots. That combination is what keeps out driving rain and cuts street noise. Sliding systems are the usual choice for balconies and wide openings; openable casements seal more tightly and suit bedrooms and living rooms. Fixed glazing is useful where you want light without ventilation — stairwells, above door heads, or a window that opens onto a busy road. We can combine fixed and openable panels in one frame so the elevation still reads as a single window.
 - Included: Measurement and frame detailing for each opening; Multi-chamber UPVC profiles with steel reinforcement; Glass specification to suit the room and exposure; Gaskets, drainage and sealed perimeter joints; Optional integrated mosquito nets and grills
@@ -98,7 +99,7 @@
     A: Very little. Wipe the frames with water and mild soap, and keep the drainage slots and tracks clear. The hardware may need occasional adjustment over the years.
 
 ### Aluminium Works
-- URL: https://avinteriordecoration.com/services/aluminium-works
+- URL: https://www.avinteriordecoration.com/services/aluminium-works
 - Summary: Aluminium is still the most practical way to divide an office, glaze a balcony or replace a rusting steel window. The frame section and the finishing decide how long it lasts.
 - Details: For offices we build partition systems with aluminium framing and glass infill, using either full-height panels or a lower solid section for privacy. Powder-coated sections are available in standard colours and give a more finished look than mill finish, especially on exterior work. For homes, aluminium sliding and openable windows remain a sensible alternative to UPVC where a large opening needs extra rigidity, or where a specific colour needs to match existing work. We fabricate to the measured opening rather than forcing a standard size into it.
 - Included: Site measurement and fabrication drawings; Powder-coated or mill-finish aluminium sections; Glass, laminate or solid infill panels; Sliding, openable and fixed configurations; Installation, sealing and hardware adjustment
@@ -116,7 +117,7 @@
     A: A typical office partition is measured, fabricated and installed within a couple of weeks, depending on the glass and the size of the job. We confirm the timeline with the quotation.
 
 ### Glass Partitions & Railings
-- URL: https://avinteriordecoration.com/services/glass-partitions-and-railings
+- URL: https://www.avinteriordecoration.com/services/glass-partitions-and-railings
 - Summary: Glass keeps light moving through a space and makes a staircase or balcony feel open. It also has to be the right thickness, correctly supported and safely installed — this is not a place to improvise.
 - Details: For office cabins we use 12 mm toughened glass partitions with patch fittings or a slim aluminium channel, depending on how the door needs to operate. In homes, glass partitions work well between a living room and a study, or to close off a staircase without blocking daylight. Balcony and staircase railings are specified around the opening they protect. Toughened glass is heat-treated so it breaks into small, blunt pieces rather than shards; the panels are held in stainless steel spigots, clamps or a channel, with a handrail where the height or use calls for one.
 - Included: Site measurement and railing height checks; Toughened glass to the required thickness; Stainless steel spigots, clamps, patch fittings or channels; Handrail options in steel, aluminium or wood; Installation and safety check with you on site
@@ -134,7 +135,7 @@
     A: Yes. Use stainless steel hardware rated for exterior use and clean the glass and fittings regularly to prevent salt build-up.
 
 ### Flooring
-- URL: https://avinteriordecoration.com/services/flooring
+- URL: https://www.avinteriordecoration.com/services/flooring
 - Summary: Most flooring failures start under the floor, not on top of it. Moisture, uneven screed and poor expansion gaps cause more problems than the surface material ever does.
 - Details: Vinyl is the practical choice for kitchens, clinics and busy offices: it is water-resistant, quiet underfoot and easy to clean. Modern wood-look vinyl is convincing enough for living areas, and it handles humidity far better than solid wood. Wooden and engineered flooring bring warmth that other materials cannot match, but they need a dry subfloor and room to expand. Carpet remains a good option for bedrooms, studios and offices where sound absorption matters more than easy cleaning.
 - Included: Subfloor inspection, levelling and moisture checks; Material and shade selection with samples on site; Skirting, beading and expansion gaps detailed correctly; Clean cutting around door frames and services; Installation and post-laying care instructions
@@ -152,7 +153,7 @@
     A: Sweep or vacuum regularly and mop with a damp mop and a pH-neutral cleaner. Avoid soaking the floor or using abrasive pads.
 
 ### Mosquito Nets
-- URL: https://avinteriordecoration.com/services/mosquito-nets
+- URL: https://www.avinteriordecoration.com/services/mosquito-nets
 - Summary: In a coastal town you want the windows open in the evening. A well-fitted net lets the air in, keeps the mosquitoes out, and still lets you reach the handle and close the window.
 - Details: The right system depends on the opening. Sliding windows suit a sliding pleated net that folds to one side. Openable windows work best with a fixed or openable frame net. Doors need something you can walk through — a magnetic curtain, a pleated door or a retractable screen. We measure the window or door frame and fit the net to it, rather than covering the whole wall. That keeps the frame lines clean and means the net does not interfere with curtains, blinds or the window handle.
 - Included: Measurement of the frame and opening direction; Mesh and frame colour options to match your joinery; Pleated, honeycomb, magnetic or fixed systems; Smooth tracks, magnets and tensioning adjusted on site; Fitting to existing windows and doors
@@ -173,7 +174,7 @@
 - Q: Which areas around Thoothukudi and Tamil Nadu do you work in?
   A: Our office is at No. 2H/702A, Annai Theresa Nagar, Millerpuram, Thoothukudi (Tuticorin) 628008. We carry out site visits and installations across Thoothukudi, Tiruchendur, Kovilpatti, Tirunelveli, Nagercoil, Madurai and anywhere in Tamil Nadu.
 - Q: How do I get a price or book a free site visit?
-  A: Call or WhatsApp +91 97150 32513 with the rooms you want to work on, or submit the contact form. We visit your site, take exact measurements, bring material samples and give you a free itemised quotation separating material and labour.
+  A: Call +91 95669 63121 or WhatsApp +91 97150 32513 with the rooms you want to work on, or submit the contact form. We visit your site, take exact measurements, bring material samples and give you a free itemised quotation separating material and labour.
 - Q: Which interior materials last best in Thoothukudi's coastal humidity?
   A: Salt air and humidity affect untreated wood and cheap hardware. For kitchens, utility zones and coastal openings, we recommend PVC or UPVC cupboards, powder-coated aluminium, multi-chamber steel-reinforced UPVC windows, waterproof vinyl flooring and marine-grade stainless steel glass fittings.
 - Q: Do you supply materials or work with what I have?
